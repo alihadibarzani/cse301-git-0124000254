@@ -1,3 +1,0 @@
-Ali Hadi Ali
-01-24-00254
-SE UG3 Sec3
